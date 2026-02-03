@@ -1,0 +1,343 @@
+nav ul li  {
+display: inline-block;
+padding: 50px 35px;
+
+ } 
+ @media (max-width:768px){
+    #navbar ul{
+        display: none;
+    }
+ }
+ 
+ @import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Quicksand:wght@500&display=swap');
+*{
+ padding: 0;
+ margin: 0;
+ box-sizing:border-box;
+
+}
+body{
+
+    font-family:"Quicksand", sans-serif ;
+}
+/* HEADER START*/
+#navbar{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+
+}
+#navbar img{
+    width: 100px;
+    margin-left: 100px;
+
+}
+#navbar ul{
+    display: flex;
+    margin-right: 100px;
+    
+}
+    
+
+.container{width: 100%;
+    background-image: url(https://images.unsplash.com/photo-1526243741027-444d633d7365?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MTl8fGJvb2tzfGVufDB8fDB8fHww)  ;
+    height: 85vh; width: 100%;
+    
+    background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+
+justify-content: center;
+
+    
+    background-color:black}
+    
+ nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    margin: auto;}
+
+ nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+ }
+    nav ul li a:hover{
+        color: rgb(129, 39, 87);
+        transition: 0.2s;
+    }
+    nav ul li a:hover{
+        color: rgb(141, 23, 23);
+        
+    }
+    .logo{
+        color: white;
+        font-size: 45px;
+        font-weight: bold;
+    }span{
+    color: rgb(182, 60, 11);
+    }
+    .btn-subs{
+        background-color: rgb(182, 60, 11);
+        color: white;
+        padding: 10px 20px;
+        border-radius: 5px;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    .btn-subs:hover{
+        background-color: rgb(141, 23, 23);
+        color: yellowgreen;
+        text-decoration: none;
+        transition: 0.2s;
+        padding: 7px 32px;
+        border-radius:30px ;
+        transform: scale(1.1);
+    }
+.content{margin-bottom: 8%;
+margin-top: 12%;
+display: flex;
+justify-content: space-between;
+align-items: center;}
+.text-box{
+    width: 100%;
+    min-height: 100vh;
+    background-size: cover;
+background-repeat: no-repeat;
+background-position: center;
+display: flex;
+flex-direction: column;
+justify-content: center;
+padding: 60px;
+    
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCKRy-WlfQ4lVjIilxVQ-oj_MY-SSyW_55mA&s);
+
+    
+
+
+
+
+
+}
+.text-box h1 {
+
+    color:wheat
+    
+}
+.text-box p{
+    color: wheat;
+    margin: 20px 0 40px;
+    font-size: 20px;
+}
+span .lll{
+    color: yellow
+}
+.btn{text-decoration: none;color: white;font-weight: bold;background-color: slateblue;
+padding:35px 20px;;
+border-radius: 20px;
+box-shadow:0px 0px 5px black;
+    
+
+}
+.btn:hover{
+    
+
+    
+background-color: transparent
+;
+    text-decoration: none;
+    transition: 0.2s;
+    outline:none;
+
+
+    border: crimson 2px solid; }
+
+    section#About{
+        margin-top: 20px;
+        height: 100vh;
+        padding: 50px;
+        box-sizing: border-box;
+    }
+    .menu-items{display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px 1fr));
+    gap:25px;
+    padding: 40px;
+    background-color: yellow;}
+    .menu-page{background-color: black; 
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 30px;;
+        padding: 30px;
+        background-color: black;}
+
+
+    .menu-items:hover{
+background-color: #0056b3;
+transform:  translateY(-5px);}
+    .menu-items img{
+        width: 100%;
+max-width: 150px;
+border-radius: 10px;
+margin-bottom: 15px;
+    
+    }
+
+    .menu-items h3{
+        margin: 10px 0;
+        font-size: 20px;
+    }
+    .menu-items p{
+        font-size: 50px;
+        
+    }
+    .contact-section {
+    background-color: #f4f7f6;
+    padding: 60px 20px;
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    direction: rtl; /* لضبط الاتجاه من اليمين لليسار */
+}
+
+.contact-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.contact-section h2 { color: #333; margin-bottom: 10px; }
+.contact-section p { color: #777; margin-bottom: 30px; }
+
+.contact-info {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin-bottom: 30px;
+}
+
+.info-item { margin: 10px; color: #555; }
+.info-item i { color: #007bff; font-size: 24px; display: block; margin-bottom: 10px; }
+
+.fb-button {
+    display: inline-block;
+    background-color: #1877F2; /* لون فيسبوك الرسمي */
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.fb-button:hover {
+    background-color: #145dbf;
+    transform: translateY(-3px);
+}/* للشاشات المتوسطة (Tablets) */
+@media (max-width: 768px) {
+    .contact-section {
+        padding: 40px 10px;
+    }
+    .contact-container {
+        padding: 20px;
+    }
+}
+
+/* للشاشات الصغيرة جداً (Mobile Phones) */
+@media (max-width: 480px) {
+    .contact-section h2 {
+        font-size: 1.5rem; /* تصغير الخط قليلاً */
+    }
+    .info-item {
+        flex: 0 0 100%; /* جعل كل معلومة تأخذ سطراً كاملاً */
+    }
+    .fb-button {
+        width: 100%; /* جعل الزر بعرض الشاشة لسهولة الضغط */
+        box-sizing: border-box;
+    }
+}
+/* تنسيق عام مرن */
+.contact-container {
+    width: 92%;
+    max-width: 800px; /* عرض أكبر قليلاً ليناسب التابلت */
+    margin: 20px auto;
+    transition: all 0.3s ease-in-out;
+}
+
+/* 1. للشاشات الكبيرة والموبايلات العريضة (مثل iPhone 13 Pro Max في وضع العرض) والتابلت الصغير */
+@media (max-width: 992px) {
+    .contact-container {
+        max-width: 700px;
+        padding: 35px;
+    }
+}
+
+/* 2. مخصوص للتابلت (iPad / Tablets) */
+@media (max-width: 768px) {
+    .contact-info {
+        display: grid;
+        grid-template-columns: 1fr 1fr; /* تقسيم المعلومات لعمودين */
+        gap: 15px;
+    }
+}
+
+/* 3. مخصوص للموبايلات الحديثة (iPhone 13 Pro Max / Samsung Ultra) */
+/* هذه الشاشات عرضها غالباً بين 390px إلى 430px */
+@media (max-width: 430px) {
+    .contact-section {
+        padding: 20px 10px;
+    }
+    
+    .contact-container {
+        width: 95%;
+        padding: 25px 15px;
+        border-radius: 20px; /* حواف أنعم تليق بتصميم الآيفون */
+    }
+
+    .contact-info {
+        grid-template-columns: 1fr; /* العودة لعمود واحد في الموبايل */
+    }
+
+    .contact-section h2 {
+        font-size: 1.8rem;
+        font-weight: 800; /* خط سميك وواضح */
+    }
+
+    .fb-button {
+        padding: 15px;
+        font-size: 17px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+    }
+}
+
+
+
+
+
+
+    
+
+
+
+
+
+
+    
+    
+    
+    
+    
+    
+
+
+
+
+
+
+
